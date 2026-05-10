@@ -4,6 +4,7 @@ A dynamic integer array in C, inspired by C++'s `std::vector<int>`.
 Handles automatic resizing, insertion, removal, and memory management — no external dependencies.
 
 ## Project layout
+```
 vector/
 ├── include/
 │   └── vector.h        # public API
@@ -12,6 +13,7 @@ vector/
 ├── examples/
 │   └── demo.c          # usage demo
 └── Makefile
+```
 
 ## Getting started
 
